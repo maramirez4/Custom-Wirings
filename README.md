@@ -1,4 +1,4 @@
-# JDR94 Custom Wiring — V4.1
+# JDR94 Custom Wiring — V4.2
 
 An open guitar electronics project developed for a Jackson JDR94 electric guitar.
 
@@ -12,17 +12,17 @@ This project documents a custom electric guitar wiring system design that combin
 * 6-way dual-axis ultraswitch
 * 2 push-pull potentiometers: one switch is for single-coil simulation and the other is to reverse the phase of the middle pickup while connecting it to the output
 * Single-coil simulation circuit with passive filtering and pickup compensation
+* Reactive treble-bleed circuit: highs are preserved while rolling the volume down, independent of the tone's lowpass filter setting.
 * Latching blower switch — engages the bridge pickup directly to the output
 * Momentary killswitch — cuts the signal when pressed, useful in certain playing contexts
-* Treble-bleed circuit
 
 This switching system provides **48** different pickup configurations across all superswitch/ultraswitch inner workings. 
 
 ## Schematic
 
-**V4.1** is the current documented version of the design.
+**V4.2** is the current documented version of the design.
 
-**[Download the complete V4.1 schematic](JDR94%20Custom%20V4.1%20%282026-11-10%29.pdf)**
+**[Download the complete V4.2 schematic](JDR94%20Custom%20V4.2%20%282026-12-04%29.pdf)**
 
 The wiring system provides multiple pickup and coil configurations through the main 5-way superswitch, including:
 
@@ -51,7 +51,7 @@ For the complete switching logic and circuit details, see the schematic.
 The schematic includes the complete wiring diagram, switching logic, component values, pickup configurations, and bill of materials.
 
 
-# AM7 Custom Wiring — V3.0
+# AM7 Custom Wiring — V3.1
 
 Another open guitar electronics project, developed for my custom 7-string guitar equipped with two humbuckers.
 
@@ -64,17 +64,17 @@ This project documents a custom electric guitar wiring system design that combin
 * 6-way dual-axis ultraswitch
 * 2 push-pull potentiometers: one switch is for single-coil simulation and the other is to reverse the neck pickup's phase and north/south structure.
 * Single-coil simulation circuit with passive filtering and pickup compensation
+* Reactive treble-bleed circuit: highs are preserved while rolling the volume down, independent of the tone's lowpass filter setting.
 * Latching blower switch — engages the bridge pickup directly to the output
 * Momentary killswitch — cuts the signal when pressed, useful in certain playing contexts
-* Treble-bleed circuit
 
 This switching system provides **34** different pickup configurations across all superswitch/ultraswitch inner workings. 
 
 ## Schematic
 
-**V3.0** is the current documented version of the design.
+**V3.1** is the current documented version of the design.
 
-**[Download the complete V3.0 schematic](AM7%20V3.0%20%282026-11-23%29.pdf)**
+**[Download the complete V3.1 schematic](AM7%20V3.1%20%282026-12-04%29.pdf)**
 
 The wiring system provides multiple pickup and coil configurations through the main 5-way superswitch, including:
 
